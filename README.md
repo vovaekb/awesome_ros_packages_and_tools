@@ -205,6 +205,7 @@ modern header-only C++ library designed for mobile robotics and navigation. Its 
 
 | Title | Description | Link |
 | ------------- | --------- | ---------- | 
+| **Rovant** | Desktop ROS 2 IDE for Ubuntu and Windows. |[github](https://octaboomai.github.io/Rovant/)|
 |**ROS Dev Toolkit**|VS Code extension for ROS development that keeps package creation, node/launch execution, and runtime graph inspection in one place.|[github](https://github.com/BogdanTNT/ROS_vscode_extension)|
 | **ROS 2 Project Builder** | CLI-based tool that automates the creation of ROS 2 packages and node structures. |[github](https://github.com/Madwesh-india/ros2-project-builder)|
 |**launch_graph** | ROS 2 tool that visualizes the structure of your launch files. It recursively finds included launch files and node actions, then generates a visual graph using Graphviz.|[github](https://github.com/ijnek/launch_graph)|
