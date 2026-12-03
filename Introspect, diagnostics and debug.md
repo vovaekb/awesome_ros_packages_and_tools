@@ -2,6 +2,7 @@
 
 | Title | Description | Links |
 | ------------- | ------------- | ------------- |
+|**ros2-snapshot*| Save a live ROS 2 system (nodes, topics, QoS, services, actions, parameters) to one YAML file, and later diff two snapshots in plain English.| [github](https://github.com/fitzyracing1/ros2-snapshot)|
 |**ros2ebpf**| ROS 2 full observability statistics empowered by eBPF. | [github](https://github.com/fujitatomoya/ros2ebpf), [Discourse](https://discourse.openrobotics.org/t/ros2ebpf-topic-service-rates-and-drop-indicators-for-every-ros-2-process-on-a-host-via-ebpf-no-rebuild-or-restart/59744) |
 |**fastdds_transport_viz**| Shows which Fast DDS transport each ROS 2 topic is communicated over — UDPv4, UDPv6, TCP, shared memory (SHM) or zero-copy data-sharing — and why. | [github](https://github.com/atinfinity/fastdds_transport_viz)|
 |**ros2inspector**| Static ROS 2 architecture analysis, visualization, and policy checks.|[github](https://www.linkedin.com/feed/update/urn:li:activity:7488862298925809664?updateEntityUrn=urn%3Ali%3Afs_updateV2%3A%28urn%3Ali%3Aactivity%3A7488862298925809664%2CFEED_DETAIL%2CEMPTY%2CDEFAULT%2Cfalse%29)|
