@@ -16,3 +16,4 @@
 |**PlotJuggler**|tool to visualize time series that is fast, powerful and intuitive.|[github](https://github.com/facontidavide/PlotJuggler)|
 |**terminal_pcl_visualizer** | A high-performance, real-time 3D Point Cloud visualizer for your terminal. Built with ROS 2 and FTXUI, it allows you to visualize point clouds and control robots directly from your CLI with near-zero latency. |[github](https://github.com/nathanshankar/terminal_pcl_visualizer)|
 |**Kyvern**|Decision provenance and accountability infrastructure for autonomous systems.|[github](https://github.com/altunbulakemre75/kyvern)|
+|**robot_monitor**| Zero-config health monitor and live web dashboard for ROS 2: maps every node to its process, measures every topic and explains what is broken (QoS mismatches, stalled topics, CPU-starved nodes, memory leaks) with a fix. | [github](https://github.com/PhysicalFleet/robot_monitor) |
