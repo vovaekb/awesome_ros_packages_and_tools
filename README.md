@@ -279,6 +279,13 @@ New client API for modern asynchronous programming in the Robot Operating System
 
 [github](https://github.com/iv461/icey)
 
+
+**ROS 2 Shared Memory Transport**
+
+A generic transport for moving binary payloads between ROS 2 processes on the same Linux host. 
+
+[github](https://github.com/Maik13579/ros2_shm_transport)
+
 ## 🏭 Industrial robots
 
 **reductstore_agent**
