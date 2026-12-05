@@ -56,3 +56,9 @@ Detect silent depth failures on transparent objects, in ROS 2.
 
 [github](https://github.com/limit-case/ros2)
 [Discourse](https://discourse.openrobotics.org/t/limit-case-ros2-flag-silent-depth-failures-on-transparent-objects-jazzy-humble/59851)
+
+**lidar_map_cleaner**
+
+Remove people and other moving objects from 3D LiDAR SLAM maps, online and offline, and build clean 2D occupancy / OctoMap / elevation layers for navigation
+
+[github](https://github.com/Hwan-32/lidar_map_cleaner)
