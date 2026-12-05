@@ -311,7 +311,7 @@ A ROS 2 library for Java. Uses Fast-DDS middleware. Fully compatible with other 
 
 [github](https://github.com/vovaekb/awesome_ros_packages_and_tools)
 
-**rclgo**
+🇬🇴 **rclgo**
 
 ROS2 client library Golang wrapper.
 
@@ -323,20 +323,24 @@ Native Swift client library for ROS 2. Publishes and subscribes over Zenoh (via 
 
 [github](https://github.com/youtalk/swift-ros2)
 
-
-**rclnodejs**
+🇯‌🇸‌ **rclnodejs**
 
 Node.js client library for ROS 2 that provides comprehensive JavaScript and TypeScript APIs for developing ROS 2 solutions.
 
 [github](https://github.com/RobotWebTools/rclnodejs)
 
-**tf2_rs**
+🇯‌🇸‌**ros-mobile-bridge**
+Protocol adapters for connecting JavaScript and TypeScript runtimes to ROS 2 robots. One IProtocolClient interface, two transports today (Foxglove WebSocket v1 and rosbridge v2), Zenoh on the public roadmap. Runs in React Native, browsers, Node.js, and Electron from the same build.
+
+[github](https://github.com/AuriLabsTech/ros-mobile-bridge)
+
+🦀**tf2_rs**
 
 tf2_rs provides Rust bindings for a focused subset of ROS 2 TF2.
 
 [github](https://github.com/olingo99/tf2_rs)
 
-**Copper Runtime & SDK**
+🦀**Copper Runtime & SDK**
 
 Operating system for robots - build, run, and replay your entire robot deterministically.
 
