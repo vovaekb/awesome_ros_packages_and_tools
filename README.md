@@ -329,7 +329,8 @@ Node.js client library for ROS 2 that provides comprehensive JavaScript and Type
 
 [github](https://github.com/RobotWebTools/rclnodejs)
 
-🇯‌🇸‌**ros-mobile-bridge**
+🇯‌🇸‌ **ros-mobile-bridge**
+
 Protocol adapters for connecting JavaScript and TypeScript runtimes to ROS 2 robots. One IProtocolClient interface, two transports today (Foxglove WebSocket v1 and rosbridge v2), Zenoh on the public roadmap. Runs in React Native, browsers, Node.js, and Electron from the same build.
 
 [github](https://github.com/AuriLabsTech/ros-mobile-bridge)
