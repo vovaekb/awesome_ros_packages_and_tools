@@ -63,6 +63,12 @@ Lightweight safety middleware for ROS 2 mobile robots.
 
 [github](https://github.com/ZC502/ros2_kinematic_guard)
 
+**Humanoid Motion Retarget & Kinematic QA Cluster**
+
+Zero-dependency `0.90x` soft joint-limit & stability kinematic QA auditor (`--strict` CI gate), deterministic pure-Python clustering, and static HTML5 Canvas scatter-plot exporter for 29/31-DOF humanoid pipelines.
+
+[github](https://github.com/guma-robots/humanoid-motion-retarget-cluster)
+
 ## 👁️ Perception 
 
 **Surround Vision for ROS 2**
