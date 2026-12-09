@@ -61,3 +61,10 @@ ROS2 wrapper for Tensorflow aloowing to load pretrained neural networks and perf
 Low-latency WebRTC video + Nav2/teleop for ROS 2 in Flutter
 
 [github](https://github.com/robot-stream/robot_stream)
+
+
+**ros2_openvino_toolkit**
+
+Deep learning inference for ROS 2 with Intel® OpenVINO™ on Intel CPU, GPU and NPU
+
+[github](https://github.com/intel/ros2_openvino_toolkit)
