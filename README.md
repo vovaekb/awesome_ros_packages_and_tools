@@ -185,6 +185,11 @@ Containerised PX4 v1.17 SITL, ROS 2 Jazzy and Gazebo Harmonic lab. Flies a C++ O
 [github](https://github.com/palcode/opendronelab)
 [docs](https://palcode.github.io/opendronelab)
 
+**gz_rfid_system**
+
+Lightweight Gazebo Sim (`gz-sim`) system plugin and ROS 2 Jazzy bridge for RFID proximity tag simulation with dynamic runtime range control.
+
+[github](https://github.com/levi-dev8/gz_rfid_system)
 
 ## 🖼️ Visualization, GUI
 
