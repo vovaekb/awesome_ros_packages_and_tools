@@ -27,6 +27,11 @@ This package provides a set of simple math utilities to work with angles.
 
 [github](https://github.com/ros/angles)
 
+**tf2_shm**
+A shared-memory transform buffer for C, C++ and Python on Linux. Share one transform history across processes, with or without ROS 2.
+
+[github](https://github.com/Maik13579/tf2_shm)
+
 
 ## ✍️ Logging
 
