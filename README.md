@@ -196,6 +196,12 @@ Lightweight Gazebo Sim (`gz-sim`) system plugin and ROS 2 Jazzy bridge for RFID 
 
 [github](https://github.com/levi-dev8/gz_rfid_system)
 
+**urdf-drive-check**
+
+Check URDF wheel geometry against Gazebo DiffDrive or ros2_control settings, locally or in GitHub Actions.
+
+[github](https://github.com/phamthitamtcglll-arch/urdf-drive-check)
+
 ## 🖼️ Visualization, GUI
 
 [List of Visualization and GUI related tools](<Visualization and GUI.md>)
@@ -251,6 +257,12 @@ ROS 2 Unit Tests Framework.
 C++ ROS 2 framework for inserting controlled faults into robot topics, transforms, and services, then checking expected fault outcomes with scenario assertions.
 
 [github](https://github.com/reeceholland/ros2_fault_injection)
+
+**diffdrive-motion-tests**
+
+Compare wheel odometry with Gazebo poses during straight, reverse, spin and arc tests.
+
+[github](https://github.com/phamthitamtcglll-arch/diffdrive-motion-tests)
 
 ## Language models
 
