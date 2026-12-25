@@ -74,6 +74,12 @@ Zero-dependency `0.90x` soft joint-limit & stability kinematic QA auditor (`--st
 
 [github](https://github.com/guma-robots/humanoid-motion-retarget-cluster)
 
+**Q-NSAI Neuro-Symbolic Safety Envelope & QUBO Benchmark**
+
+Zero-dependency Rust safety envelope verifier (288.9 ns/op hot path, zero heap allocations, C-ABI FFI for ROS 2 C++/Python nodes) enforcing kinematic, speed, torque, battery, and 3D collision invariants alongside a deterministic QUBO task-allocation solver.
+
+[github](https://github.com/ofraMesseJ/qnsai-constraint-bench)
+
 ## 👁️ Perception 
 
 **Surround Vision for ROS 2**
