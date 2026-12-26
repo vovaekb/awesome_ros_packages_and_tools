@@ -202,6 +202,13 @@ Check URDF wheel geometry against Gazebo DiffDrive or ros2_control settings, loc
 
 [github](https://github.com/phamthitamtcglll-arch/urdf-drive-check)
 
+**itwalks robot dog**
+
+3D-printable quadruped with twelve hobby servos, as URDF and MJCF, with print files and a gait found in MuJoCo. One parametric Python file rewrites the models and the print files when you change the legs or the servos. Not a ROS package.
+
+[github](https://github.com/abdumutalipabay0/itwalks/tree/main/dog)
+[docs](https://abdumutalipabay0.github.io/itwalks/)
+
 ## 🖼️ Visualization, GUI
 
 [List of Visualization and GUI related tools](<Visualization and GUI.md>)
