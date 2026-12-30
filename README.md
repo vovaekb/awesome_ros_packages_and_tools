@@ -202,6 +202,13 @@ Check URDF wheel geometry against Gazebo DiffDrive or ros2_control settings, loc
 
 [github](https://github.com/phamthitamtcglll-arch/urdf-drive-check)
 
+**Kestrel Autonomy**
+
+Open-source simulator for GPS-denied UAV navigation with ROS 2 Jazzy nodes, GNSS jamming and spoofing scenarios, and sensor-fault injection.
+
+[github](https://github.com/Darthh/kestrel-autonomy)
+[website](https://kestrel-autonomy.com/)
+
 ## 🖼️ Visualization, GUI
 
 [List of Visualization and GUI related tools](<Visualization and GUI.md>)
