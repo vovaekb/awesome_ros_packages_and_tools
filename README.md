@@ -165,6 +165,12 @@ RosClaw connects OpenClaw to ROS2 (the Robot Operating System) through an intell
 
 ## 🎲 Robot simulation,modelling
 
+**BotsTest AI Lab**
+
+Zero-install browser robotics simulation workbench running MuJoCo 4.2.0 WASM & Rapier3D across 74 official Menagerie robots, URDF/MJCF/SDF/USDA inspection, classical control labs, and 3-tier physics-verified tasks.
+
+[website](https://ai.botstest.com/)
+
 **sw2robot**
 
 SolidWorks → robot (URDF) converter. Turn a SolidWorks assembly into a URDF, then clean it up in the browser.
